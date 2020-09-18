@@ -6,7 +6,7 @@ Je vais vous donner les instructions d'installation avec des captures d'écran.
    Il y a une version Mac et une version Windows disponibles pour télécharger - https://www.mamp.info/en/downloads/
 
 2. Quand MAMP est installé, rendez-vous sur la page d'accueil du serveur et cliquez sur TOOLS et ensuite PHPMYADMIN.
-![](tim-sans-sommeil/images/Capture d’écran, le 2020-09-18 à 15.09.51.png)
+![](https://github.com/JoelTremblay/tim-sans-sommeil/blob/master/images/Capture%20d’écran%2C%20le%202020-09-18%20à%2015.09.51.png)
 
 3. Cliquez ensuite sur l'onglet SQL et copiez-collez ce qui suit et cliquez GO - 
 CREATE USER 'admin'@'localhost' IDENTIFIED WITH mysql_native_password AS '';GRANT ALL PRIVILEGES ON *.* TO 'admin'@'localhost' REQUIRE NONE      WITH GRANT OPTION MAX_QUERIES_PER_HOUR 0 MAX_CONNECTIONS_PER_HOUR 0 MAX_UPDATES_PER_HOUR 0 MAX_USER_CONNECTIONS 0;
