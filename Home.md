@@ -8,7 +8,7 @@ Je vais vous donner les instructions d'installation avec des captures d'écran.
 2. Quand MAMP est installé, rendez-vous sur la page d'accueil du serveur et cliquez sur TOOLS et ensuite PHPMYADMIN.
 ![](https://github.com/JoelTremblay/tim-sans-sommeil/blob/master/images/Capture%20d’écran%2C%20le%202020-09-18%20à%2015.09.51.png)
 
-3. Cliquez ensuite sur l'onglet SQL et copiez-collez ce qui suit et cliquez GO - 
+3. Cliquez ensuite sur l'onglet SQL et copiez-collez ce qui suit et cliquez GO (Vous créez essentiellement l'utilisateur mysql qui est utilisé pour se connecter à la base de données inclue dans le dépôt.)- 
 CREATE USER 'admin'@'localhost' IDENTIFIED WITH mysql_native_password AS '';GRANT ALL PRIVILEGES ON *.* TO 'admin'@'localhost' REQUIRE NONE      WITH GRANT OPTION MAX_QUERIES_PER_HOUR 0 MAX_CONNECTIONS_PER_HOUR 0 MAX_UPDATES_PER_HOUR 0 MAX_USER_CONNECTIONS 0;
 ![](https://github.com/JoelTremblay/tim-sans-sommeil/blob/master/images/Capture%20d’écran%2C%20le%202020-09-18%20à%2015.10.25.png)
 
